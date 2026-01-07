@@ -3,5 +3,5 @@ main = "index.js"
 compatibility_date = "2025-09-12"
 
 [[kv_namespaces]]
-binding = "blog"
+binding = "CFBLOG"
 id = "3d0c15e2b222491c89b1aa4c9d4afde8"
